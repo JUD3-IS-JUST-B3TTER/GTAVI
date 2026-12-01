@@ -1,0 +1,11 @@
+:root{color-scheme:dark;--ink:#120f1a;--paper:#fff3e8;--muted:#e2cbc5;--pink:#ff8d87;--peach:#ffbe8e;--cyan:#83e5d7;--line:#fff0df35;--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Space Grotesk",sans-serif;--xs:clamp(.75rem,.72rem + .1vw,.84rem);--sm:clamp(.875rem,.82rem + .2vw,1rem);--base:clamp(1rem,.95rem + .2vw,1.15rem);--ease:cubic-bezier(.22,1,.36,1)}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--ink);color:var(--paper);font:500 var(--base)/1.45 var(--body);font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{opacity:.64;cursor:progress}
+button:focus-visible,canvas:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;width:24px;height:24px}
+kbd{font:700 var(--xs)/1 var(--body)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
